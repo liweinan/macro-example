@@ -1,0 +1,28 @@
+# Rust 编译输出
+/target/
+**/*.rs.bk
+*.pdb
+
+# Cargo
+# 对于库项目，取消注释下面这行
+# Cargo.lock
+
+# IDE 相关
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# 编辑器备份文件
+*.bak
+*.tmp
+
+# 日志文件
+*.log
+
+# 环境变量文件
+.env
+.env.local
+
